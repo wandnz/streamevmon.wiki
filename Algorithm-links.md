@@ -47,3 +47,5 @@ This page contains a whole bunch of links that I found but haven't got around to
     * [raid-02.dvi - 2002-10-raid-alert-correlation-paper.pdf](http://reeves.csc.ncsu.edu/papers-and-other-stuff/2002-10-raid-alert-correlation-paper.pdf "raid-02.dvi - 2002-10-raid-alert-correlation-paper.pdf")
     * [Techniques and tools for analyzing intrusion alerts | ACM Transactions on Information and System Security](https://dl.acm.org/doi/pdf/10.1145/996943.996947 "Techniques and tools for analyzing intrusion alerts | ACM Transactions on Information and System Security")
   * [A Method for Temporal Event Correlation - 191658.pdf](http://dl.ifip.org/db/conf/im/im2019-ws1-annet/191658.pdf "A Method for Temporal Event Correlation - 191658.pdf")
+* Datasets
+  * [Azure Public Dataset](https://github.com/Azure/AzurePublicDataset)
